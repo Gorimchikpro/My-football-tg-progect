@@ -1,0 +1,118 @@
+{
+    "1993568680": {
+        "players": [
+            {
+                "name": "Add club",
+                "age": "Add club",
+                "height": "Адажаа",
+                "position": "Аааааааа",
+                "leg": "А",
+                "number": "А"
+            },
+            {
+                "name": "And",
+                "age": "D",
+                "height": "D",
+                "position": "Ddssss",
+                "leg": "Ddsss",
+                "number": "D"
+            },
+            {
+                "name": "1",
+                "age": "1",
+                "height": ".",
+                "position": ":",
+                "leg": ";",
+                "number": ";"
+            },
+            {
+                "name": "Максим",
+                "age": "50",
+                "height": "1678",
+                "position": "Защ",
+                "leg": "права",
+                "number": "30"
+            }
+        ],
+        "clubs": [
+            {
+                "league": "В",
+                "name": "А",
+                "city": "А",
+                "stadium": "А",
+                "position": "А"
+            },
+            {
+                "league": "А",
+                "name": "А",
+                "city": "А",
+                "stadium": "А",
+                "position": "А"
+            },
+            {
+                "league": "Ла ліга",
+                "name": "Барселона",
+                "city": "Барселона",
+                "stadium": "Спотіфай арена",
+                "position": "1"
+            }
+        ]
+    },
+    "8158714321": {
+        "players": [
+            {
+                "name": "ііі",
+                "age": "і",
+                "height": "і",
+                "position": "і",
+                "leg": "і",
+                "number": "s"
+            },
+            {
+                "name": "s",
+                "age": "s",
+                "height": "a",
+                "position": "z",
+                "leg": "c",
+                "number": "w"
+            },
+            {
+                "name": "aaaaa",
+                "age": "2222",
+                "height": "165",
+                "position": "2",
+                "leg": "r",
+                "number": "10"
+            },
+            {
+                "name": "Ad",
+                "age": "20",
+                "height": "102",
+                "position": "goalkeeper",
+                "leg": "right",
+                "number": "200"
+            }
+        ],
+        "clubs": [
+            {
+                "league": "s",
+                "name": "s",
+                "city": "s",
+                "stadium": "s",
+                "position": "s"
+            }
+        ]
+    },
+    "722533545": {
+        "players": [
+            {
+                "name": "Марина",
+                "age": "47",
+                "height": "168",
+                "position": "Вратар",
+                "leg": "права",
+                "number": "5"
+            }
+        ]
+    }
+}
